@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# ディスク使用量履歴 (Phase 5: 枯渇予測用のローカルデータ)
+/.data/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
